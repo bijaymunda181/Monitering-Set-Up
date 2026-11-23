@@ -6,7 +6,7 @@ cp elk.repo /etc/yum.repos.d/elk.repo  &>>${log}
 func_exit_status
 
 echo -e "\e[36m Installing Elasticsearch service\e[0m"
-cp yum install elasticsearch -y  &>>${log}
+sudo dnf install --enablerepo=elasticsearch elasticsearch -y  &>>${log}
 func_exit_status
 
 echo -e "\e[36mStarting elasticsearch Service\e[0m"
