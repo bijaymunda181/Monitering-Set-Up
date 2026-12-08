@@ -43,3 +43,37 @@ Filebeat is lightweight and designed to monitor log files and forward new events
 4. Logstash process and filter the logs.
 5. Elasticsearch stores and indexes the logs.
 6. Kibana displays the logs through dashboards and visualization.
+
+## 4.What is the difference between Elasticsearch and Logstash?
+Elasticsearch stores, indexes, and searches data. Logstash collects, processes, transforms, and forwards data.
+
+
+
+## 5.Why do we use Filebeat?
+Filebeat is a lightweight agent that monitors log files and forwards events to Logstash or Elasticsearch.
+
+
+
+## 6.What are the three stages of Logstash?
+Input, Filter, and Output.
+
+
+
+## 7.What is Grok?
+Grok is a Logstash filter plugin used to extract structured fields from unstructured log messages.
+
+
+
+## 8.What is an Elasticsearch shard?
+
+## 9.What is a replica?
+
+## 10.What are Elasticsearch Green, Yellow, and Red statuses?
+
+## 11.Which port does Logstash Beats input commonly use?
+
+## 12.Which port does Kibana commonly use?
+
+## 13.How would you troubleshoot Kibana showing no data?
+
+## 14.What is ILM?Index Lifecycle Management automates index retention, rollover, and lifecycle transitions.
