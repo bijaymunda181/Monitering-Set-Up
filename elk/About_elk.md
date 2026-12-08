@@ -28,3 +28,18 @@ A user tries to SSH into a Linux server but gets permission denied.
 3. Elasticsearch stores and indexes it.
 4. You open Kibana and search for SSH authentication failures.
 5. You identify which server is having login issues.
+
+## 1. What is filebeat ?
+Filebeat collect logs from multiple servers and forward it to the logstash server. It can collect Application logs, ssh failure logs, Authentication failure logs.
+
+## 2. why do we use Filebeat if logstash can collect logs?
+Logstash can read files directly, but installing filebeat on  multiple application is often more practical.</br>
+Filebeat is lightweight and designed to monitor log files and forward new events.
+
+## 3. Tell me the ELK data flow ?
+1. Linux servers generate logs.
+2. Filebeat read log files.
+3. Filebeat forward logs to logstash.
+4. Logstash process and filter the logs.
+5. Elasticsearch stores and indexes the logs.
+6. Kibana displays the logs through dashboards and visualization.
