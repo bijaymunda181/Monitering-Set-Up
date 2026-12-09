@@ -74,5 +74,5 @@ Green means all shards are allocated, yellow means primary shards are allocated 
 ## 13.How would you troubleshoot Kibana showing no data?
 I will check the status of filebeat service, logstash input and output, Elasticsearch indices, kibana data view, timestamp, and selected time range.
 
-## 14.What is ILM?Index Lifecycle Management automates index retention, rollover, and lifecycle transitions.
-Index lifecycle management automate index retention, rollover, and lifecycle transitions.
+## 14.What is ILM?
+Index Lifecycle Management automates index retention, rollover, and lifecycle transitions.
