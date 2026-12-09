@@ -47,33 +47,32 @@ Filebeat is lightweight and designed to monitor log files and forward new events
 ## 4.What is the difference between Elasticsearch and Logstash?
 Elasticsearch stores, indexes, and searches data. Logstash collects, processes, transforms, and forwards data.
 
-
-
 ## 5.Why do we use Filebeat?
 Filebeat is a lightweight agent that monitors log files and forwards events to Logstash or Elasticsearch.
-
-
 
 ## 6.What are the three stages of Logstash?
 Input, Filter, and Output.
 
-
-
 ## 7.What is Grok?
 Grok is a Logstash filter plugin used to extract structured fields from unstructured log messages.
 
-
-
 ## 8.What is an Elasticsearch shard?
+A shard is a copy of an Elasticsearch index that allows data be distributed across nodes.
 
 ## 9.What is a replica?
+A replica is a copy of a primary shard used for redundancy and search availability.
 
 ## 10.What are Elasticsearch Green, Yellow, and Red statuses?
+Green means all shards are allocated, yellow means primary shards are allocated but some replicas are not, and Red means at least one primary shard is unallocated . 
 
 ## 11.Which port does Logstash Beats input commonly use?
+5044
 
 ## 12.Which port does Kibana commonly use?
+5610
 
 ## 13.How would you troubleshoot Kibana showing no data?
+I will check the status of filebeat service, logstash input and output, Elasticsearch indices, kibana data view, timestamp, and selected time range.
 
 ## 14.What is ILM?Index Lifecycle Management automates index retention, rollover, and lifecycle transitions.
+Index lifecycle management automate index retention, rollover, and lifecycle transitions.
