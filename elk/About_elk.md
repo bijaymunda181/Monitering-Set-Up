@@ -33,7 +33,7 @@ A user tries to SSH into a Linux server but gets permission denied.
 Filebeat collect logs from multiple servers and forward it to the logstash server. It can collect Application logs, ssh failure logs, Authentication failure logs.
 
 ## 2. why do we use Filebeat if logstash can collect logs?
-Logstash can read files directly, but installing filebeat on  multiple application is often more practical.</br>
+Logstash can read files directly, but installing filebeat on  multiple  is often more practical.</br>
 Filebeat is lightweight and designed to monitor log files and forward new events.
 
 ## 3. Tell me the ELK data flow ?
@@ -57,7 +57,7 @@ Input, Filter, and Output.
 Grok is a Logstash filter plugin used to extract structured fields from unstructured log messages.
 
 ## 8.What is an Elasticsearch shard?
-A shard is a copy of an Elasticsearch index that allows data be distributed across nodes.
+A shard is a smaller part of an Elasticsearch index. It allows Elasticsearch to distribute data across multiple nodes
 
 ## 9.What is a replica?
 A replica is a copy of a primary shard used for redundancy and search availability.
