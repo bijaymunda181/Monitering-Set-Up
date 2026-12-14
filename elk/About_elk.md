@@ -33,7 +33,7 @@ A user tries to SSH into a Linux server but gets permission denied.
 Filebeat collect logs from multiple servers and forward it to the logstash server. It can collect Application logs, ssh failure logs, Authentication failure logs.
 
 ## 2. why do we use Filebeat if logstash can collect logs?
-Logstash can read files directly, but installing filebeat on  multiple  is often more practical.</br>
+Logstash can read files directly, but installing filebeat on  multiple servers are often more practical.</br>
 Filebeat is lightweight and designed to monitor log files and forward new events.
 
 ## 3. Tell me the ELK data flow ?
